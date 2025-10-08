@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Page 2</title>
+</head>
+<body>
+<h1>Page 2</h1>
+<p>Кот-айтишник, который помогает с кодом:</p>
+<img src="https://avatars.mds.yandex.net/i?id=94542e00d3270242f21d80be642e6562_l-5329060-images-thumbs&n=13" alt="IT Cat Meme" width="400"/>
+<br/>
+<a th:href="@{/hello}">Назад на Hello</a><br/>
+<form th:action="@{/logout}" method="post">
+    <button type="submit">Logout</button>
+</form>
+</body>
+</html>

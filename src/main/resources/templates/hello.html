@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Hello</title>
+</head>
+<body>
+<h1>Hello Page</h1>
+<p>Добро пожаловать на защищённую страницу!</p>
+<a th:href="@{/page2}">Перейти на страницу 2</a><br/>
+
+<form th:action="@{/logout}" method="post">
+    <button type="submit">Logout</button>
+</form>
+</body>
+</html>
